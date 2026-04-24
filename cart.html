@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | LuxXorin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Top Marquee -->
+    <div class="marquee-bar">
+        <div class="marquee-content">
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black Tier ✨</span>
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black Tier ✨</span>
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black Tier ✨</span>
+        </div>
+    </div>
+
+    <!-- Main Navigation Sticky Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">LuxXorin</a>
+            </div>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Categories <i class="fas fa-chevron-down nav-icon-small"></i></a>
+                        <div class="dropdown mega-menu">
+                            <div class="mega-column">
+                                <h3>Women</h3>
+                                <a href="#">Ethnic Wear</a>
+                                <a href="#">Bags & Footwear</a>
+                            </div>
+                            <div class="mega-column">
+                                <h3>Men</h3>
+                                <a href="#">Shirts & T-shirts</a>
+                                <a href="#">Footwear</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Search for Brands">
+                </div>
+                <div class="action-icons">
+                    <div class="account-wrapper" style="position: relative; display: flex; align-items: center; padding: 10px 0;">
+                        <a href="signin.html" class="icon-btn" id="authBtn" title="Sign In">
+                            <i class="far fa-user"></i>
+                        </a>
+                        <div class="dropdown auth-dropdown" id="authDropdown" style="right: 0; left: auto; min-width: 150px; z-index: 105;">
+                            <!-- Handled by main.js -->
+                        </div>
+                    </div>
+                    <a href="wishlist.html" class="icon-btn" title="Wishlist"><i class="far fa-heart"></i><span class="badge wishlist-badge">0</span></a>
+                    <a href="cart.html" class="icon-btn" style="color: var(--primary-color);" title="Cart"><i class="fas fa-shopping-bag"></i><span class="badge">2</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header reveal">
+            <h1>Your Shopping Cart</h1>
+            <p>Review the exceptionally curated items in your bag before proceeding to secure checkout.</p>
+        </div>
+
+        <div class="cart-layout reveal">
+            <div class="cart-items-list">
+                
+                <!-- Cart Item 1 -->
+                <div class="cart-item">
+                    <div class="cart-item-img">
+                        <img src="assets/clothing_dress.png" alt="Ruby Evening Gown">
+                    </div>
+                    <div class="cart-item-details">
+                        <div class="cart-item-brand">LuxXorin Exclusive</div>
+                        <div class="cart-item-title">Ruby Evening Gown</div>
+                        <div class="cart-item-price">₹ 24,999</div>
+                        
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="qty-input" value="1" min="1">
+                                <button class="qty-btn"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <button class="remove-btn"><i class="far fa-trash-alt"></i> Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Item 2 -->
+                <div class="cart-item">
+                    <div class="cart-item-img">
+                        <img src="assets/clothing_suit.png" alt="Italian Wool Blazer">
+                    </div>
+                    <div class="cart-item-details">
+                        <div class="cart-item-brand">Tailored Fit</div>
+                        <div class="cart-item-title">Premium Italian Wool Blazer</div>
+                        <div class="cart-item-price">₹ 14,500</div>
+                        
+                        <div class="cart-item-actions">
+                            <div class="qty-selector">
+                                <button class="qty-btn"><i class="fas fa-minus"></i></button>
+                                <input type="number" class="qty-input" value="1" min="1">
+                                <button class="qty-btn"><i class="fas fa-plus"></i></button>
+                            </div>
+                            <button class="remove-btn"><i class="far fa-trash-alt"></i> Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Order Summary Glassmorphism Sticky Card -->
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                
+                <div class="summary-row">
+                    <span>Subtotal (2 items)</span>
+                    <span>₹ 39,499</span>
+                </div>
+                <div class="summary-row">
+                    <span>Estimated Tax</span>
+                    <span>₹ 1,975</span>
+                </div>
+                <div class="summary-row">
+                    <span>Premium Shipping</span>
+                    <span style="color: var(--primary-color);">FREE</span>
+                </div>
+                
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span>₹ 41,474</span>
+                </div>
+                
+                <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+                <button class="btn btn-outline checkout-btn" style="border-color: #555; color: #a0a0a0;">Continue Shopping</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom container">
+            <p>&copy; 2026 LuxXorin. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

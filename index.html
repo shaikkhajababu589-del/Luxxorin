@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxXorin | The Pinnacle of Luxury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Top Marquee -->
+    <div class="marquee-bar"
+        style="background-color: var(--true-black); color: var(--accent-color); padding: 5px 0; font-size: 0.8rem; text-align: center;">
+        <div class="marquee-content"
+            style="white-space: nowrap; overflow: hidden; animation: marquee 20s linear infinite;">
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black
+                Tier ✨</span>
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black
+                Tier ✨</span>
+        </div>
+    </div>
+
+    <!-- Main Navigation Sticky Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"
+                    style="font-size: 1.5rem; font-weight: 600; font-family: var(--font-serif); color: var(--primary-color);">LuxXorin</a>
+            </div>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Categories <i class="fas fa-chevron-down nav-icon-small"></i></a>
+                        <div class="dropdown mega-menu">
+                            <div class="mega-column">
+                                <h3>Women</h3>
+                                <a href="#">Ethnic Wear</a>
+                                <a href="#">Bags & Footwear</a>
+                            </div>
+                            <div class="mega-column">
+                                <h3>Men</h3>
+                                <a href="#">Shirts & T-shirts</a>
+                                <a href="#">Footwear</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Search for Brands">
+                </div>
+                <div class="action-icons">
+                    <div class="account-wrapper" style="position: relative; display: flex; align-items: center;">
+                        <a href="signin.html" class="icon-btn" id="authBtn" title="Sign In">
+                            <i class="far fa-user"></i>
+                        </a>
+                        <div class="dropdown auth-dropdown" id="authDropdown"
+                            style="right: 0; left: auto; min-width: 150px; z-index: 105;">
+                            <!-- Handled by main.js -->
+                        </div>
+                    </div>
+                    <a href="wishlist.html" class="icon-btn" title="Wishlist"><i class="far fa-heart"></i><span
+                            class="badge wishlist-badge">0</span></a>
+                    <a href="cart.html" class="icon-btn" title="Cart"><i class="fas fa-shopping-bag"></i><span
+                            class="badge">2</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Carousel -->
+        <section class="hero-section">
+            <div class="carousel-slide active" style="background-image: url('assets/hero_fashion.png');">
+                <div class="slide-content">
+                    <h2 class="light-text">The Pre-Fall Collection</h2>
+                    <p>Discover unstructured opulence and modern aesthetics handpicked for the discerning.</p>
+                    <a href="#" class="btn btn-light">Explore Now</a>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('assets/clothing_suit.png');">
+                <div class="slide-content">
+                    <h2 class="light-text">Timeless Elegance</h2>
+                    <p>Elevate your wardrobe with our signature bespoke tailoring.</p>
+                    <a href="#" class="btn btn-primary">Shop Collection</a>
+                </div>
+            </div>
+            <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            <div class="carousel-dots">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section container reveal">
+            <h2 class="section-title">Shop by <span class="title-accent">Category</span></h2>
+            <div class="category-scroll">
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/clothing_dress.png" alt="Dresses">
+                    </div>
+                    <span>Dresses</span>
+                </div>
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/clothing_suit.png" alt="Suits">
+                    </div>
+                    <span>Suits</span>
+                </div>
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/clothing_jacket.png" alt="Jackets">
+                    </div>
+                    <span>Jackets</span>
+                </div>
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/clothing_casual.png" alt="Casual">
+                    </div>
+                    <span>Casual</span>
+                </div>
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/hero_fashion.png" alt="New Arrivals">
+                    </div>
+                    <span>New Arrivals</span>
+                </div>
+                <div class="category-item">
+                    <div class="cat-img-wrapper">
+                        <img src="assets/clothing_dress.png" alt="Accessories">
+                    </div>
+                    <span>Accessories</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid Section -->
+        <section class="products-section container reveal">
+            <h2 class="section-title">Curated <span class="title-accent">Selections</span></h2>
+            <div class="product-grid">
+                <!-- Static Products (Fallback) -->
+                <div class="product-card" data-id="101">
+                    <div class="product-badge">New Arrival</div>
+                    <div class="img-container">
+                        <img src="assets/clothing_dress.png" alt="Evening Dress">
+                        <div class="hover-actions">
+                            <button class="circle-btn add-to-wishlist-btn" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="circle-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="brand">Armani Exchange</h4>
+                        <p class="name">Evening Silk Dress</p>
+                        <div class="price"><span class="current">₹ 24,999</span></div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="102">
+                    <div class="img-container">
+                        <img src="assets/clothing_jacket.png" alt="Leather Jacket">
+                        <div class="hover-actions">
+                            <button class="circle-btn add-to-wishlist-btn" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="circle-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="brand">Tag Heuer</h4>
+                        <p class="name">Premium Leather Jacket</p>
+                        <div class="price"><span class="current">₹ 1,50,000</span></div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="103">
+                    <div class="img-container">
+                        <img src="assets/clothing_casual.png" alt="Casual Wear">
+                        <div class="hover-actions">
+                            <button class="circle-btn add-to-wishlist-btn" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="circle-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="brand">Jimmy Choo</h4>
+                        <p class="name">Casual Designer Fit</p>
+                        <div class="price"><span class="current">₹ 89,000</span></div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-id="104">
+                    <div class="product-badge">Exclusive</div>
+                    <div class="img-container">
+                        <img src="assets/clothing_suit.png" alt="Bespoke Suit">
+                        <div class="hover-actions">
+                            <button class="circle-btn add-to-wishlist-btn" title="Add to Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="circle-btn" title="Add to Cart"><i class="fas fa-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="brand">Gucci</h4>
+                        <p class="name">Bespoke Navy Suit</p>
+                        <div class="price"><span class="current">₹ 1,15,000</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Banner -->
+        <section class="promo-banner container reveal">
+            <div class="promo-content">
+                <h2>Join the Black Tier Membership</h2>
+                <p>Unlock early access to exclusive drops, private stylist consultations, and complimentary expedited
+                    shipping worldwide.</p>
+                <a href="signup.html" class="btn btn-outline">Discover Membership</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo">LuxXorin</div>
+                <p>Experience the absolute pinnacle of luxury shopping with our curated selection of top-tier global
+                    brands.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Boutiques</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 LuxXorin. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

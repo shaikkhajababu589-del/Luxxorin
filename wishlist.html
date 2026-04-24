@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | LuxXorin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- Top Marquee -->
+    <div class="marquee-bar">
+        <div class="marquee-content">
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black
+                Tier ✨</span>
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black
+                Tier ✨</span>
+            <span>✨ The Pinnacle of Luxury ✨ Free Premium Shipping on All Orders Over ₹15,000 ✨ Join The Elite Black
+                Tier ✨</span>
+        </div>
+    </div>
+
+    <!-- Main Navigation Sticky Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">LuxXorin</a>
+            </div>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#">Categories <i class="fas fa-chevron-down nav-icon-small"></i></a>
+                        <div class="dropdown mega-menu">
+                            <div class="mega-column">
+                                <h3>Women</h3>
+                                <a href="#">Ethnic Wear</a>
+                                <a href="#">Bags & Footwear</a>
+                            </div>
+                            <div class="mega-column">
+                                <h3>Men</h3>
+                                <a href="#">Shirts & T-shirts</a>
+                                <a href="#">Footwear</a>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Search for Brands">
+                </div>
+                <div class="action-icons">
+                    <div class="account-wrapper" style="position: relative; display: flex; align-items: center;">
+                        <a href="signin.html" class="icon-btn" id="authBtn" title="Sign In">
+                            <i class="far fa-user"></i>
+                        </a>
+                        <div class="dropdown auth-dropdown" id="authDropdown"
+                            style="right: 0; left: auto; min-width: 150px; z-index: 105;">
+                            <!-- Handled by main.js -->
+                        </div>
+                    </div>
+                    <a href="wishlist.html" class="icon-btn" title="Wishlist"><i class="far fa-heart"></i><span
+                            class="badge wishlist-badge">0</span></a>
+                    <a href="cart.html" class="icon-btn" title="Cart"><i class="fas fa-shopping-bag"></i><span
+                            class="badge">2</span></a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header reveal">
+            <h1>Your Wishlist</h1>
+            <p>Your personal collection of exquisite finds.</p>
+        </div>
+
+        <section class="products-section reveal" style="padding-top: 0;">
+            <div class="product-grid" id="wishlist-grid">
+                <!-- Dynamically populated by JS from localStorage -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-bottom container">
+            <p>&copy; 2026 LuxXorin. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
